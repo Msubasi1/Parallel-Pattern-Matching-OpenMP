@@ -1,0 +1,27 @@
+# --- Build artifacts ---
+bin/
+*.o
+*.obj
+*.d
+*.dSYM/
+
+# --- Generated test data ---
+images/
+*.bin
+
+# --- Benchmark output ---
+results/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- Misc ---
+*.zip
+*.tar.gz
